@@ -1,0 +1,17 @@
+# ── Baseline CNN (TensorFlow / Keras) ───────────────────────────────
+tensorflow>=2.13
+opencv-python
+numpy
+matplotlib
+scikit-learn
+
+# ── DenseNet121 transfer learning (PyTorch / TorchXRayVision) ────────
+torch
+torchvision
+torchaudio
+torchxrayvision
+scikit-image
+torchinfo
+
+# Note: the two notebooks use different deep-learning frameworks.
+# Install only the block you need if you are running a single notebook.
